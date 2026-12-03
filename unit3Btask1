@@ -1,0 +1,11 @@
+my_tuple = (10, 20, 30, 40, 50)
+
+print("Tuple:", my_tuple)
+
+print("First Element:", my_tuple[0])
+print("Second Element:", my_tuple[1])
+print("Last Element:", my_tuple[-1])
+
+print("Accessing all elements:")
+for element in my_tuple:
+    print(element)
