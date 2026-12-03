@@ -1,0 +1,9 @@
+text = "  Hello Python Programming  "
+
+print(text.upper())
+print(text.lower())
+print(text.strip())
+print(text.split())
+print("-".join(["Hello", "Python", "World"]))
+print(text.replace("Python", "Java"))
+print(text.find("Python"))
