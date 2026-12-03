@@ -1,0 +1,9 @@
+name = "Praveen"
+age = 18
+marks = 90
+
+print("Using format(): Name: {}, Age: {}, Marks: {}".format(name, age, marks))
+
+print(f"Using f-string: Name: {name}, Age: {age}, Marks: {marks}")
+
+print("Using % operator: Name: %s, Age: %d, Marks: %d" % (name, age, marks))
